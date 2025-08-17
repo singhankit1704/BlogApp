@@ -20,7 +20,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-d*x_=6+28*t19lk^!xz6@vfz9+i008bp-v1!)'
+SECRET_KEY ='django-insecure-d*x_=6+28*t19lk^!xz6@vfz9+i008bp-v1!'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
